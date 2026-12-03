@@ -1,4 +1,4 @@
-![ViceCore banner](https://raw.githubusercontent.com/RealEragosBilal/ViceCore/main/docs/vicecore-banner.png)
+![ViceCore banner](https://raw.githubusercontent.com/RealEragosBilal/ViceCore-Readme/main/assets/vicecore-banner.svg)
 
 <h1 align="center">ViceCore</h1>
 
