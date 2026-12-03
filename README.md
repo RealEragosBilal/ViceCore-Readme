@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/RealEragosBilal/ViceCore/main/docs/vicecore-banner.svg" alt="ViceCore" width="100%">
+  <img src="https://raw.githubusercontent.com/RealEragosBilal/ViceCore/main/docs/vicecore-banner.png" alt="ViceCore" width="100%">
 </p>
 
 <h1 align="center">ViceCore</h1>
