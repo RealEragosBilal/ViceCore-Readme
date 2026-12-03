@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080d18"/>
+      <stop offset="0.55" stop-color="#111c32"/>
+      <stop offset="1" stop-color="#07111d"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#26d9ff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#26d9ff"/>
+      <stop offset="1" stop-color="#8a6cff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#1cbde8" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#1cbde8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="420" rx="24" fill="url(#bg)"/>
+  <ellipse cx="1230" cy="210" rx="470" ry="310" fill="url(#glow)"/>
+  <g fill="none" stroke="#38c9ee" stroke-opacity=".16">
+    <path d="M920 0L1320 420M1040 0L1440 420M1160 0L1560 420M1280 0L1680 420"/>
+    <path d="M980 420L1380 0M1100 420L1500 0M1220 420L1620 0"/>
+    <circle cx="1270" cy="210" r="155" stroke-width="2"/>
+    <circle cx="1270" cy="210" r="115" stroke-width="1"/>
+    <circle cx="1270" cy="210" r="75" stroke-width="1"/>
+  </g>
+  <path d="M0 335H1600" stroke="url(#line)" stroke-width="2"/>
+  <path d="M0 340H1600" stroke="#7c6cff" stroke-opacity=".18"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="112" y="188" fill="#f4f8ff" font-size="94" font-weight="700" letter-spacing="3">VICECORE</text>
+    <text x="118" y="242" fill="#9eb5cf" font-size="25" letter-spacing="5">XBOX SERIES X|S  •  WINDOWS</text>
+    <text x="118" y="300" fill="#39d5f2" font-size="18" font-weight="600" letter-spacing="4">NATIVE EXECUTION. CONSOLE TRANSLATION. PC ENHANCEMENTS.</text>
+  </g>
+  <g fill="#39d5f2">
+    <circle cx="1480" cy="76" r="4"/><circle cx="1510" cy="76" r="4" opacity=".5"/><circle cx="1540" cy="76" r="4" opacity=".25"/>
+  </g>
+</svg>
