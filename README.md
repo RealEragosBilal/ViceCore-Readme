@@ -41,7 +41,7 @@ ViceCore is not affiliated with or endorsed by Microsoft, Rockstar Games, NVIDIA
 | Rust edition | 2024 |
 | Upscaling | Game's native path and NVIDIA DLSS options |
 | Frame generation | NVIDIA DLSS Frame Generation; AMD FSR 3 option |
-| In-game settings | Redesigned F1 control menu |
+| In-game settings | F1 control menu |
 | Performance overlay | Startup notices for DLSS / frame generation and performance-related status |
 | Public release | Planned within the next few days; final validation in progress |
 
